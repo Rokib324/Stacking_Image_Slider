@@ -1,8 +1,13 @@
 import React from 'react'
+import Bg from './components/Bg'
+import Slider from './components/Slider'
 
 const App = () => {
   return (
-    <div className='bg-red-500 text-white p-4'>App</div>
+    <div className='centerChild h-screen'>
+      <Bg />
+      <Slider />
+    </div>
   )
 }
 
